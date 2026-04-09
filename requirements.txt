@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+openai
+python-dotenv
+pydantic-settings
+fastapi-clerk-auth
+sqlalchemy>=2.0
+clerk-backend-api
